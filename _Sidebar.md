@@ -1,6 +1,6 @@
 * [Home](https://github.com/kc9wwh/logCollection/wiki)
 * Setup Guides
-   * logCollection.sh
-   * logCollection-encStrings.sh
+   * General
+   * Encrypted Strings
 * Self Service 
 * FAQ's
