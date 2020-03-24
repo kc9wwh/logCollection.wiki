@@ -2,5 +2,6 @@
 * Setup Guides
    * General
    * Encrypted Strings
-* Self Service 
+* Self Service
+* Reporting
 * FAQ's
