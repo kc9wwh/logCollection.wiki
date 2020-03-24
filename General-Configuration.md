@@ -16,7 +16,7 @@ This guide will provide step-by-step instructions for configuring the logCollect
    * Attach Script
    * Configure Script Parameters
       * Jamf Pro URL: _https://instanceName.jamfcloud.com_
-      * Jamf Pro User: _A Jamf Pro user too use the API_
+      * Jamf Pro User: _A Jamf Pro user with [the necessary privileges](https://github.com/kc9wwh/logCollection/wiki/FAQ's#what-permissions-are-required-for-the-api-user)_
       * Jamf Pro Pass: _The password for the above user_
       * Log Files: _Unix path to log files you want collected_
          * Recommended: _/private/var/log/install.log* /private/var/log/jamf.log /private/var/log/system.log*_
