@@ -2,6 +2,8 @@
 
 ## Welcome to the logCollection Wiki!
 
+**WARNING:** Do not set this policy as ongoing at recurring check-in or scope to all devices unless you have this configured as a Self Service policy. Doing so will make your Jamf Pro environment come down crying.
+
 **Please Note:** Once you've downloaded the compressed logs from Jamf Pro, you should **delete** them from the inventory record. These attachments live in the database and as always, we want to keep the database as lean and clean as possible.
 
 ***
