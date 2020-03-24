@@ -27,4 +27,4 @@ This guide will provide step-by-step instructions for configuring the logCollect
 
 5. Test & Enjoy!
 
-*If you'd like to use encrypted strings for the jamfProPass variable, [click here]().*
+*If you'd like to use encrypted strings for the jamfProPass variable, [click here](https://github.com/kc9wwh/logCollection/wiki/Using-Encrypted-Strings).*
