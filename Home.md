@@ -14,13 +14,9 @@ logCollection is a single script you can upload into Jamf Pro and use via Self S
    * [logCollection.sh](https://github.com/kc9wwh/logCollection/blob/master/logCollection.sh)
    * [logCollection.sh w/ EncryptedStrings built-in](https://github.com/kc9wwh/logCollection/blob/master/logCollection-encStrings.sh)
 2. Upload to Jamf Pro
-3. Configure Script Parameter Labels
-4. Create a Policy
+3. Create a Policy
    * Attach Script
    * Configure Script Parameters
    * Configure Self Service tab *optional*
-5. Test & Enjoy!
 
-***
-
-*Detailed step-by-step directions coming soon...*
+Thats it! Just test and enjoy. If you are looking for detailed step-by-step instructions, start with [General Setup](https://github.com/kc9wwh/logCollection/wiki/General-Configuration) on the right-hand side.
