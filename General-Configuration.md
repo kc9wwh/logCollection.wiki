@@ -12,12 +12,13 @@ This guide will provide step-by-step instructions for configuring the logCollect
 3. Create a Policy
    * Assign Policy Name
    * Select Trigger & Frequency
+   * Remove Restart Payload *optional*
    * Attach Script
    * Configure Script Parameters
    * Configure Scope
    * Configure Self Service tab *optional*
 
-![alt text](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/AddScriptToJamf.gif "Create a Policy")
+![alt text](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/CreatePolicy.gif "Create a Policy")
 
 5. Test & Enjoy!
 
