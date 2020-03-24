@@ -22,6 +22,4 @@ This guide will provide step-by-step instructions for configuring the logCollect
 
 5. Test & Enjoy!
 
-![alt text](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/AddScriptToJamf.gif "Test & Enjoy")
-
 *If you'd like to use encrypted strings for the jamfProPass variable, [click here]().
