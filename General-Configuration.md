@@ -20,6 +20,9 @@ This guide will provide step-by-step instructions for configuring the logCollect
       * Jamf Pro Pass: _The password for the above user_
       * Log Files: _Unix path to log files you want collected_
          * Recommended: _/private/var/log/install.log* /private/var/log/jamf.log /private/var/log/system.log*_
+         * Tips
+            * Separate multiple log files with a space
+            * Add an `*` to the end to capture rolled over logs
    * Configure Scope
    * Configure Self Service tab *optional*
 
