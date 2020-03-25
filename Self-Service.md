@@ -12,7 +12,7 @@ Below is a sample configuration of the Self Service tab for this workflow.
 
 **Description:**
 ```
-Sometime we need some additional information to troubleshoot issues you are facing and may request that you send your log files to the Help Desk. To do this, click the button below to send us information that can help in diagnosing the issues you are facing.
+Sometimes we need some additional information to troubleshoot issues you are facing and may request that you send your log files to the Help Desk. To do this, click the button below to send us information that can help in diagnosing the issues you are facing.
 
 The following log files will be sent to the Help Desk:
 * /private/var/log/install.log
