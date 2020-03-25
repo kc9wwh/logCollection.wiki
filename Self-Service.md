@@ -24,3 +24,4 @@ The following log files will be sent to the Help Desk:
 
 ***
 
+![Example Dialog](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/ExampleSelfServiceDialog.png)
