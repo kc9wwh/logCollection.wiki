@@ -7,7 +7,7 @@ This guide will provide step-by-step instructions for configuring the logCollect
    * Assign Category
    * Configure Script Parameter Labels
 
-![alt text](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/AddScriptToJamf-Enc.gif "Add Script to Jamf Pro")
+![Add Script to Jamf Pro](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/AddScriptToJamf-Enc.gif "Add Script to Jamf Pro")
 
 3. Generate Encrypted String
    * Open your Internet Browser and [go here](https://github.com/jamf/Encrypted-Script-Parameters/blob/master/EncryptedStrings_Bash.sh)
@@ -17,7 +17,7 @@ This guide will provide step-by-step instructions for configuring the logCollect
    * Enter the following command: `GenerateEncryptedString "yourPasswordHere"`
    * Leave Terminal Open
 
-![alt text](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/GenerateEncryptedStrings.gif "Add Script to Jamf Pro")
+![Add Script to Jamf Pro](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/GenerateEncryptedStrings.gif "Add Script to Jamf Pro")
 
 4. Create a Policy
    * Assign Policy Name
@@ -38,6 +38,6 @@ This guide will provide step-by-step instructions for configuring the logCollect
    * Configure Scope
    * Configure Self Service tab *optional*
 
-![](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/CreatePolicyEnc.gif "Create Policy in Jamf Pro")
+![Create Policy in Jamf Pro](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/CreatePolicyEnc.gif "Create Policy in Jamf Pro")
 
 Thats it!
