@@ -38,4 +38,6 @@ This guide will provide step-by-step instructions for configuring the logCollect
    * Configure Scope
    * Configure Self Service tab *optional*
 
-![](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/CreatePolicy-Enc.gif "Create Policy in Jamf Pro")
+![](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/CreatePolicyEnc.gif "Create Policy in Jamf Pro")
+
+Thats it!
