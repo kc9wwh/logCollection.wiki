@@ -1,4 +1,4 @@
-This guide will provide step-by-step instructions for configuring the logCollection-encStrings.sh in Jamf Pro using Script Parameters along with [Encrypted Strings](https://github.com/jamf/Encrypted-Script-Parameters) via a Self Service Policy.
+This guide will provide step-by-step instructions for configuring the logCollection-encStrings.sh in Jamf Pro using Script Parameters along with [Encrypted Strings](https://github.com/kc9wwh/EncryptedStrings/) via a Self Service Policy.
 
 1. Download the Latest Version [here](https://github.com/kc9wwh/logCollection/blob/master/logCollection-encStrings.sh)
 2. Add Script to Jamf Pro
@@ -10,7 +10,7 @@ This guide will provide step-by-step instructions for configuring the logCollect
 ![Add Script to Jamf Pro](https://kc9wwh-media.s3.us-east-2.amazonaws.com/logCollection/media/AddScriptToJamf-Enc.gif "Add Script to Jamf Pro")
 
 3. Generate Encrypted String
-   * Open your Internet Browser and [go here](https://github.com/jamf/Encrypted-Script-Parameters/blob/master/EncryptedStrings_Bash.sh)
+   * Open your Internet Browser and [go here](https://github.com/kc9wwh/EncryptedStrings/blob/master/EncryptedStrings_Bash.sh)
    * Copy Lines 8-16
    * Launch Terminal
    * Paste copied lines from above and hit `enter`
